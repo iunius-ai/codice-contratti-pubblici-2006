@@ -6,7 +6,7 @@ a) il prezzo;
 b) la qualita';
 c) il pregio tecnico;
 d) le caratteristiche estetiche e funzionali;
-e) le caratteristiche ambientali;
+e) le caratteristiche ambientali e il contenimento dei consumi energetici e delle risorse ambientali dell'opera o del prodotto;
 f) il costo di utilizzazione e manutenzione;
 g) la redditivita';
 h) il servizio successivo alla vendita;
