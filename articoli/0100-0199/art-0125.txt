@@ -10,7 +10,7 @@ b) mediante procedura di cottimo fiduciario.
 5. I lavori in economia sono ammessi per importi non superiori a 200.000. I lavori assunti in amministrazione diretta non possono comportare una spesa complessiva superiore a 50.000 euro.
 6. I lavori eseguibili in economia sono individuati da ciascuna stazione appaltante, con riguardo alle proprie specifiche competenze e nell'ambito delle seguenti categorie generali:
 a) manutenzione o riparazione di opere od impianti quando l'esigenza e' rapportata ad eventi imprevedibili e non sia possibile realizzarle con le forme e le procedure previste agli articoli 55, 121, 122;
-b) manutenzione di opere o di impianti di importo non superiore a 100.000 euro;
+b) manutenzione di opere o di impianti...;
 c) interventi non programmabili in materia di sicurezza;
 d) lavori che non possono essere differiti, dopo l'infruttuoso esperimento delle procedure di gara;
 e) lavori necessari per la compilazione di progetti;
