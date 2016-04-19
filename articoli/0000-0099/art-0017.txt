@@ -1,10 +1,3 @@
 Art. 17
 
-(Contratti secretati o che esigono particolari misure di sicurezza).
-1. Le disposizioni del presente codice relative alle procedure di affidamento possono essere derogate:
-a) per i contratti al cui oggetto, atti o modalita' di esecuzione e' attribuita una classifica di segretezza;
-b) per i contratti la cui esecuzione deve essere accompagnata da speciali misure di sicurezza, in conformita' a disposizioni legislative, regolamentari o amministrative.
-2. Ai fini dell'esclusione di cui al comma 1, lettera a), le amministrazioni e gli enti usuari attribuiscono, con provvedimento motivato, le classifiche di segretezza ai sensi dell'articolo 42 della legge 3 agosto 2007, n. 124, ovvero di altre norme vigenti. Ai fini dell'esclusione di cui al comma 1, lettera b), le amministrazioni e gli enti usuari dichiarano, con provvedimento motivato, i lavori, i servizi e le forniture eseguibili con speciali misure di sicurezza individuate nel predetto provvedimento.
-3. I contratti di cui al comma 1 sono eseguiti da operatori economici in possesso dei requisiti previsti dal presente codice e del nulla osta di sicurezza, ai sensi e nei limiti di cui all'articolo 42, comma 1-bis, della legge n. 124 del 2007.
-4. L'affidamento dei contratti di cui al presente articolo avviene previo esperimento di gara informale a cui sono invitati almeno cinque operatori economici, se sussistono in tale numero soggetti qualificati in relazione all'oggetto del contratto e sempre che la negoziazione con piu' di un operatore economico sia compatibile con le esigenze di segretezza e sicurezza.
-5. I contratti di cui al presente articolo posti in essere da amministrazioni statali sono sottoposti esclusivamente al controllo successivo della Corte dei conti, la quale si pronuncia altresi' sulla regolarita', sulla correttezza e sull'efficacia della gestione. Dell'attivita' di cui al presente comma e' dato conto entro il 30 giugno di ciascun anno in una relazione al Parlamento.
+PROVVEDIMENTO ABROGATO DAL D.LGS. 18 APRILE 2016, N. 50
